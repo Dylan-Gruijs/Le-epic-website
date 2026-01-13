@@ -1,0 +1,54 @@
+*,
+*::before,
+*::after {
+margin: 0;
+
+padding: 0;
+
+box-sizing: border-box; 
+}
+
+html {
+   font-size: 62.5%;
+}
+body{
+   font-size: 1.6rem;
+   background-color: rgb(97, 97, 97);
+}
+
+h2{
+    font-size: 4rem;
+}
+header{
+    font-size: 3rem;
+    padding: 4rem 2rem;
+    box-shadow: 2rem;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.Fotos{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    padding: 1rem;
+    background-color: rgb(161, 156, 156);
+}
+.flex-item{
+    background-color: rgb(97, 97, 97);
+    flex-basis: calc(25% - 2rem);
+    border: 1px rgb(189, 189, 189);
+    color: white;
+    padding: 2rem;
+    border-radius: 5rem;
+    flex-wrap: wrap;
+}
+
+footer{
+  text-align: center;
+  padding: 1rem;
+  background-color: rgb(97, 97, 97);
+  color: white;
+  font-size: 2rem;
+}
